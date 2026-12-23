@@ -12,7 +12,7 @@ Estudo Desenvolvimento de Sistemas em Fortaleza e tenho o **Python** como lingua
 ![Python](https://img.shields.io/badge/PYTHON-0A1024?style=for-the-badge&logo=python&logoColor=60A5FA)
 ![Java](https://img.shields.io/badge/JAVA-0A1024?style=for-the-badge&logo=openjdk&logoColor=60A5FA)
 ![HTML5](https://img.shields.io/badge/HTML5-0A1024?style=for-the-badge&logo=html5&logoColor=60A5FA)
-![CSS3](https://img.shields.io/badge/CSS3-0A1024?style=for-the-badge&logo=css3&logoColor=60A5FA)
+![CSS3](https://img.shields.io/badge/CSS3-0A1024?style=for-the-badge&logo=css&logoColor=60A5FA)
 ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-0A1024?style=for-the-badge&logo=javascript&logoColor=60A5FA)
 ![Git](https://img.shields.io/badge/GIT-0A1024?style=for-the-badge&logo=git&logoColor=60A5FA)
 
